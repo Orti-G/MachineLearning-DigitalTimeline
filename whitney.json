@@ -1,0 +1,223 @@
+{
+	"title": {
+		"media": {
+			"url": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_xlarge/public/2019-09/0925_rosenblatt_main.jpg?itok=SE0aS7ds",
+			"caption": "Frank Rosenblatt, Ph.D., works on the “electronic profile analyzing computer” - a precursor to the perceptron.",
+			"credit": "Division of Rare and Manuscript Collections"
+		},
+		"text": {
+			"headline": "Perceptron <br/> by Frank Rosenblatt",
+			"text": "<p>A single-layer artificial neural network that could adjust its weights to learn from data, pioneering machine learning. Rosenblatt's Perceptron model and its hardware incarnation, the Mark I Perceptron, laid foundational ideas for neural networks despite its inability to solve non-linear problems.</p>"
+		}
+	},
+	"events": [
+		{
+			"media": {
+				"url": "https://miro.medium.com/v2/resize:fit:1100/format:webp/1*LB10KFg5J7yK1MLxTXcLdQ.jpeg",
+				"caption": "Utilizing backpropagation for training neural networks",
+				"credit": "Medium photo:<a href='https://medium.com/@sallyrobotics.blog/backpropagation-and-its-alternatives-c09d306aae4c'>Ravichandra</a>"
+			},
+			"start_date": {
+				"month": "10",
+				"day": "9",
+				"year": "1986"
+			},
+			"text": {
+				"headline": "Backpropagation Popularized",
+				"text": "<p>Although Paul Werbos first proposed the idea of using backpropagation in his 1974 PhD thesis, it went largely unnoticed during the first “neural network winter.” The technique gained recognition only later when David Rumelhart, Geoffrey Hinton, and Ronald Williams (1986) popularized it as a practical method for training neural networks.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.youtube.com/watch?v=ewsvsJQOuTI",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"month": "11",
+				"day": "",
+				"year": "1998"
+			},
+			"text": {
+				"headline": "LeNet-5",
+				"text": "<p>In November 1998, Yann LeCun and colleagues published “Gradient-Based Learning Applied to Document Recognition,” introducing LeNet-5, an early convolutional neural network for handwritten digit recognition. It demonstrated the power of CNNs for image tasks and inspired modern deep vision models.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://galileo-unbound.blog/wp-content/uploads/2025/02/nnbanner.jpg?w=1024",
+				"caption": "",
+				"credit": "Courtesy photo by <a href='https://galileo-unbound.blog/2025/02/05/a-short-history-of-neural-networks/'>David D. Nolte</a>"
+			},
+			"start_date": {
+				"month": "7",
+				"day": "",
+				"year": "2006"
+			},
+			"text": {
+				"headline": "Deep Belief Networks<br> by Hinton, Osindero & Teh",
+				"text": "<p>July 2006 saw the publication of “A fast learning algorithm for deep belief nets” in Neural Computation, introducing Deep Belief Networks (DBNs) that enabled efficient layer-wise pre-training of deep networks. This reignited interest in neural network research after years of AI winters.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*yEkXZqLYGqJ8VRXOtMhYVQ.jpeg",
+				"caption": "",
+				"credit": "<a href='https://deepai.org/machine-learning-glossary-and-terms/imagenet'>Deep AI</a>"
+			},
+			"start_date": {
+				"month": "",
+				"day": "",
+				"year": "2009"
+			},
+			"text": {
+				"headline": "ImageNet Released",
+				"text": "<p>ImageNet, a large-scale dataset with over 14 million hand-annotated images, was released in 2009, providing a massive benchmark that catalyzed breakthroughs in computer vision. Its availability transformed research by enabling data-driven, deep learning methods.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.youtube.com/watch?v=UZDiGooFs54",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"month": "9",
+				"day": "30",
+				"year": "2012"
+			},
+			"text": {
+				"headline": "AlexNet Wins ImageNet",
+				"text": "<p>On September 30, 2012, AlexNet, a deep CNN developed by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton, won the ImageNet Challenge by a wide margin—ushering in the modern deep learning era. Its success validated the power of deep convolutional models on large-scale tasks.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://serokell.io/files/6f/6fq4jm7j.pic1_Word2Vec.png",
+				"caption": "Technology used to represent the relationships between different words in the form of a graph",
+				"credit": "Courtesy photo by <a href='https://serokell.io/blog/word2vec'>Inna Logunova, Olga Bolgurtseva</a>"
+			},
+			"start_date": {
+				"month": "",
+				"day": "",
+				"year": "2013"
+			},
+			"text": {
+				"headline": "Word2Vec (Google)",
+				"text": "<p>In 2013, Google researchers introduced Word2Vec, a neural method for learning word embeddings that capture semantic relationships and analogies, revolutionizing natural language processing. Its simple yet effective approach remains foundational in NLP.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.mdpi.com/information/information-14-00575/article_deploy/html/images/information-14-00575-g001-550.jpg",
+				"caption": "The basic structure of a GAN.",
+				"credit": "<a href='https://www.mdpi.com/2078-2489/14/10/575'>MDPI photo</a>"
+			},
+			"start_date": {
+				"month": "6",
+				"day": "10",
+				"year": "2014"
+			},
+			"text": {
+				"headline": "Generative Adversarial Network",
+				"text": "<p>The original GAN (Generative Adversarial Network) paper by Ian Goodfellow and colleagues was submitted on June 10, 2014, introducing a novel adversarial training framework enabling remarkably realistic synthetic data generation. This opened the era of modern generative modeling.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://api.time.com/wp-content/uploads/2016/03/go-lee-sedol.jpg?quality=85&w=1024",
+				"caption": "Go Player Finally Defeats Google's AlphaGo After 3 Losses",
+				"credit": "BY <a href='https://time.com/4257406/go-google-alphago-lee-sedol/'>Melissa Chan</a>"
+			},
+			"start_date": {
+				"month": "3",
+				"day": "",
+				"year": "2016"
+			},
+			"text": {
+				"headline": "AlphaGo Beats Lee Sedol",
+				"text": "<p>March 2016 marked the moment when DeepMind's AlphaGo defeated Go champion Lee Sedol in a historic match, showcasing the power of combined deep learning and reinforcement learning approaches. This was the first time AI beat a human at Go.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://media.licdn.com/dms/image/v2/D5612AQG7JTLhRNBoHw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1728058163334?e=2147483647&v=beta&t=OPDCjbMb9bItpcLdtiHZxbyJoK6CF_aE2mfSakZpfRA",
+				"caption": "",
+				"credit": "Image taken from: <a href='https://krypticmouse.hashnode.dev/attention-is-all-you-need'>https://krypticmouse.hashnode.dev/attention-is-all-you-need</a>"
+			},
+			"start_date": {
+				"month": "6",
+				"day": "",
+				"year": "2017"
+			},
+			"text": {
+				"headline": "Transformer (“Attention Is All You Need”)",
+				"text": "<p>The seminal paper “Attention Is All You Need”, introducing the Transformer architecture, appeared in June 2017. This architecture introduced self-attention mechanisms for parallel processing of sequence data and became the backbone of modern language models.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://lh4.googleusercontent.com/3DgY99bH6RTVmkdkUeVvtLJXJX3rhhWVO9d2wHSOnP7XUyNQKO8hEFss-kgzr3aaILy3qesxi9ehVhmQ5gh27nj9Pox16DQDPi1kY-_hRFJrpts7iahLut_MvWeUg1veYW1OT_oZzVyPSIpnwLuXdIkUmO_MABrYYWElYV8f9AnMiwTpeC8H7JQJbOZiuQ",
+				"caption": "",
+				"credit": "Image from: <a href='https://apiumhub.com/tech-blog-barcelona/gpt-3-playground-the-ai-that-can-write-for-you/'>Apiumhub</a>"
+			},
+			"start_date": {
+				"month": "5",
+				"day": "",
+				"year": "2020"
+			},
+			"text": {
+				"headline": "GPT-3 (OpenAI)",
+				"text": "<p>GPT-3, a groundbreaking language model with 175 billion parameters capable of few-shot learning, was announced in May 2020. Its release marked a leap in language understanding and generation, showing the power of scaling.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.youtube.com/watch?v=B9PL__gVxLI",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"month": "",
+				"day": "",
+				"year": "2021"
+			},
+			"text": {
+				"headline": "AlphaFold 2 (DeepMind)",
+				"text": "<p>In 2021, AlphaFold 2 was unveiled, using deep learning to accurately predict protein 3D structures—solving a long-standing biological challenge with near-experimental accuracy. This was a transformational breakthrough in computational biology.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://i0.wp.com/references.media/wp-content/uploads/2022/07/shutterstock_1871168869.jpg?resize=1024%2C683&ssl=1",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"month": "8",
+				"day": "22",
+				"year": "2025"
+			},
+			"text": {
+				"headline": "References:",
+				"text": "<p>Wikipedia contributors. (2025, August 9). Perceptron. Wikipedia. <br>https://en.wikipedia.org/wiki/Perceptron<br><br>Vandeput, N. (2023, August 4). A Brief History Of Neural Networks. Medium.<br> https://medium.com/analytics-vidhya/a-brief-history-of-neural-networks-c234639a43f1<br><br>Quantum News. (2024, May 8). Yann LeCun. the French AI pioneer behind the convolutional neural network. <br>Quantum Zeitgeist.<br> https://quantumzeitgeist.com/yann-lecun-the-french-ai-pioneer-behind-the-convolutional-neural-network/<br><br>Wikipedia contributors. (2024, August 13). Deep belief network. Wikipedia. <br>https://en.wikipedia.org/wiki/Deep_belief_network<br><br>DeepAI. (2020, June 25). ImageNet. DeepAI. <br>https://deepai.org/machine-learning-glossary-and-terms/imagenet<br><br>AlexNet and ImageNet: The birth of Deep Learning. (n.d.). Pinecone. <br>https://www.pinecone.io/learn/series/image-search/imagenet/</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://i0.wp.com/references.media/wp-content/uploads/2022/07/shutterstock_1871168869.jpg?resize=1024%2C683&ssl=1",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"month": "8",
+				"day": "22",
+				"year": "2025"
+			},
+			"text": {
+				"headline": "References:",
+				"text": "<p>Dangerfield, E. (2019, August 17). Word2Vec. . .What's going on? Medium.<br> https://medium.com/%40elijahdangerfield111/word2vec-whats-going-on-fc9623f47c7b<br><br>Wikipedia contributors. (2025b, August 12). Generative adversarial network. Wikipedia.<br> https://en.wikipedia.org/wiki/Generative_adversarial_network<br><br>Chan, M. (2016, March 14). Go Player finally defeats Google's AlphaGo after 3 losses. TIME.<br> https://time.com/4257406/go-google-alphago-lee-sedol/<br><br>Levy, S. (2024, March 20). 8 Google employees invented modern AI. Here's the inside story. WIRED. <br>https://www.wired.com/story/eight-google-employees-invented-modern-ai-transformers-paper/<br><br>Walsh, B. (2020, July 22). Meet the AI that can write. Axios. <br>https://www.axios.com/2020/07/22/openai-artificial-intelligence-text-language<br><br>Database, A. P. S. (n.d.). AlphaFold Protein Structure Database.<br> https://alphafold.ebi.ac.uk/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=</p>"
+			}
+		}
+	]
+}
